@@ -1,0 +1,6 @@
+{
+  "name": "Aurelia Barbería — Sistema de Gestión",
+  "description": "Sistema web profesional de gestión para barbería con citas, clientes, barberos, servicios, seguimiento en tiempo real, pagos y recordatorios por WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
